@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.ipynb_checkpoints/
+.env
+venv/
+env/
+*.pkl
+*.joblib
+.DS_Store
+Thumbs.db
